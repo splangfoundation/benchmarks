@@ -14,4 +14,3 @@ python3 run_benchmarks.py
 
 - Core toolchain: https://github.com/splangfoundation/splang
 - Published benchmark overview: https://splang.shantopaul.com/benchmarks
-- Original monorepo history: https://github.com/shantopaul/SP-Language
